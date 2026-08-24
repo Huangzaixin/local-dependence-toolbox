@@ -1,4 +1,4 @@
-This toolbox helps readers to reproduce results in the paper "Generalized local Kendall's τ: a novel framework for uncovering nonlinear local dependence", published in Biometrics (Huang & Zhang, 2026).
+This toolbox helps readers to reproduce results in the paper "Generalized local Kendall's τ: a novel framework for uncovering nonlinear local dependence", published in Biometrics (Huang & Zhang, 2026, Volume 82, Issue 3; https://doi.org/10.1093/biomtc/ujag132).
 
 1. Operation Steps: Illustrated with Example 1
    Step 1: run configuration.m to add the necessary paths to MATLAB.
